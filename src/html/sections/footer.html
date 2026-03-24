@@ -1,0 +1,83 @@
+<footer class="footer">
+	<div class="container">
+		<div class="footer__grid">
+			<!-- 1 -->
+			<a href="/" class="footer__column column-logo">
+				<img class="img-responsive" src="../../images/webp/logo.webp" alt="Logo" />
+			</a>
+			<!-- 2 -->
+			<div class="footer__column column-contacts">
+				<h3>Контакты</h3>
+				<p>+7 (999) 012-34-56</p>
+				<p>o4arovanie@lyudey.ru</p>
+			</div>
+			<!-- 3 -->
+			<div class="footer__column column-social">
+				<h3>Больше о нас</h3>
+				<div class="column-social__row">
+					<a href="https://vk.ru">
+						<img class="img-responsive" src="../../icons/vk.svg" alt="Vk" />
+					</a>
+					<a href="https://web.telegram.org">
+						<img class="img-responsive" src="../../icons/tg.svg" alt="Telegram" />
+					</a>
+					<a href="https://rutube.ru">
+						<img class="img-responsive" src="../../icons/rutube.svg" alt="Rutube" />
+					</a>
+				</div>
+			</div>
+			<!-- 4 -->
+			<div class="footer__column column-developer">
+				<p>Разработал: Попов Вадим Алексеевич <br />2025 год</p>
+			</div>
+		</div>
+	</div>
+</footer>
+
+<!-- Скриптик -->
+<script>
+	document.addEventListener("DOMContentLoaded", () => {
+		const form = document.getElementById("email-form");
+		const input = document.getElementById("email");
+		const button = document.getElementById("submit-btn");
+		const successText = form.querySelector(".form-success");
+
+		form.addEventListener("submit", (e) => {
+			e.preventDefault();
+
+			button.disabled = true;
+			button.textContent = "Отправка…";
+
+			// имитация запроса
+			setTimeout(() => {
+				input.style.display = "none";
+
+				button.disabled = true;
+				button.textContent = "Подписаться";
+
+				successText.hidden = false;
+				successText.classList.add("show");
+			}, 1200);
+		});
+
+		// Автоскейл сайта
+		function autoREM(baseSiteWidth, baseFontSize) {
+			const htmlElement = document.documentElement;
+
+			function updateFontSize() {
+				const screenWidth = window.innerWidth;
+				const scaleFactor = screenWidth / baseSiteWidth;
+				const newFontSize = baseFontSize * scaleFactor;
+
+				// if (screenWidth >= baseSiteWidth) {
+					htmlElement.style.fontSize = `${newFontSize}px`;
+				//}
+			}
+			window.addEventListener("resize", updateFontSize);
+			updateFontSize();
+		}
+
+		// Если хочешь убрать автоматический подгон сайта по ширине экрана то закоментируй autoRem(1920,16)
+		 autoREM(1920, 16);
+	});
+</script>

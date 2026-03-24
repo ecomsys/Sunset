@@ -1,0 +1,56 @@
+/* ------------------------------------------------------------------------------------------------------------------------------
+s-4 Mountain
+--------------------------------------------------------------------------------------------------------------------------------*/
+.mountain {
+	padding-bottom: 8px;
+
+	&__grid {
+		display: grid;
+		grid-template-columns: 1fr 2fr;
+		gap: 35px;
+
+		// @media (max-width:1600px){
+		// 	grid-template-columns: 1fr;
+		// }
+
+		.img-bird {
+			margin-top: -10px;
+			margin-bottom: 10px;
+			max-width: 244px;
+		}
+		.img-veer {
+			margin-top: 20px;
+			align-self: flex-end;
+			max-width: 251px;
+		}
+	}
+
+	&__item {
+		display: flex;
+		flex-direction: column;
+		gap: 17px;
+		min-width: 0;
+
+		p {
+			font-style: italic;
+			font-weight: 500;
+			font-size: 28px;
+			line-height: 136%;
+			color: var(--black-200);
+			width: 90%;
+		}
+	}
+}
+
+.video-wrapper {
+	position: relative;
+	width: 100%;
+	overflow: hidden;
+}
+
+.video-wrapper video {
+	width: 100%;
+	height: auto;
+	display: block;
+}
+

@@ -1,0 +1,105 @@
+/* ------------------------------------------------------------------------------------------------------------------------------
+s-9 Subscribe
+--------------------------------------------------------------------------------------------------------------------------------*/
+.subscribe {
+	padding-bottom: 104px;
+	&__grid {
+		display: grid;
+		grid-template-columns: 120fr 180fr;
+		gap: 60px;
+
+		// @include xl {
+		// 	grid-template-columns: 1fr;
+		// }
+
+		.column-1 {
+			display: flex;
+			flex-direction: column;
+			justify-content: center;
+			height: 100%;
+			min-width: 0;
+		}
+
+		.column-2 form {
+			height: 100%;
+			min-width: 150px;
+
+			display: flex;
+
+			gap: 27px;
+			align-items: center;
+			justify-content: flex-end;
+
+			// @include lg {
+			// 	flex-wrap: wrap;
+			// }
+		}
+
+		h2 {
+			font-style: italic;
+			font-weight: 600;
+			font-size: 44px;
+			color: var(--black-100);
+
+			margin-bottom: 17px;
+		}
+
+		p {
+			font-weight: 500;
+			font-size: 24px;
+			color: var(--blaCK-100);
+		}
+
+		input {
+			border: 2px solid var(--green);
+			border-radius: 100px;
+			padding: 10px 10px 10px 20px;
+			max-width: 628px;
+			width: 100%;
+			min-height: 60px;
+
+			font-weight: 400;
+			font-size: 18px;
+			color: var(--black-100);
+			// @include lg {
+			// 	max-width: initial;
+			// }
+		}
+
+		button {
+			border-radius: 100px;
+			padding: 10px;
+			width: 100%;
+			max-width: 191px;
+			min-height: 60px;
+
+			font-weight: 500;
+			font-size: 18px;
+			color: var(--main);
+			background: var(--green);
+			cursor: pointer;
+			transition: all 0.3s ease-in-out;
+
+			// @include lg {
+			// 	max-width: initial;
+			// }
+
+			&:hover {
+				opacity: 0.8;
+			}
+		}
+
+		button:disabled {
+			opacity: 0.5 !important;
+		}
+	}
+}
+.form-success {
+	opacity: 0;
+	transition: opacity 0.4s ease;	
+}
+
+.form-success.show {
+	opacity: 1;
+	text-align: right;	
+}

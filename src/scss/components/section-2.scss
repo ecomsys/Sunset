@@ -1,0 +1,94 @@
+
+/* ------------------------------------------------------------------------------------------------------------------------------
+s-2 Xanakai
+--------------------------------------------------------------------------------------------------------------------------------*/
+.xanakai {
+	padding-top: 40px;
+    padding-bottom: 158px;
+
+	&__grid {
+		display: grid;
+		grid-template-columns: 1fr 1fr 1fr;
+		gap: 42px;
+
+		// @include xl{			
+		// 	grid-template-columns: 1fr 1fr ;
+		// }
+		// @include md{			
+		// 	grid-template-columns: 1fr ;
+		// }
+	}
+
+	.card {
+		display: flex;
+		flex-direction: column;
+		gap: 24px;
+		text-decoration: none;
+		 min-width: 0;
+
+		&__top {
+			display: flex;
+			align-items: center;
+			gap: 39px;
+		}
+
+		&__icon {
+			width: 100px;
+			aspect-ratio: 1/1;
+			border-radius: 50%;
+			background-color: #52483e;
+			overflow: hidden;
+
+			display: flex;
+			align-items: center;
+			justify-content: center;
+
+			img {
+				width: 58%;
+			}
+		}
+
+		&__info {
+			display: flex;
+			flex-direction: column;
+			gap: 12px;
+
+			h2 {
+				font-style: italic;
+				font-weight: 400;
+				font-size: 30px;
+				color: var(--black-100);
+			}
+
+			span {
+				font-weight: 500;
+				font-size: 28px;
+				line-height: 107%;
+				color: var(--black);
+			}
+		}
+
+		&__middle {
+			overflow: hidden;
+			border-radius: 80px 20px 20px 20px;
+
+			img {
+				transition: all 0.3s ease-in-out;
+			}
+
+			&:hover img {
+				transform: scale(1.1);
+			}
+		}
+
+		&__bottom {
+			padding-top: 5px;
+			p {
+				font-weight: 400;
+				font-size: 24px;
+				line-height: 125%;
+				color: var(--black);
+			}
+		}
+	}
+}

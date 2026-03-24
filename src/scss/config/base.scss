@@ -1,0 +1,127 @@
+/* ------------------------------------------------------------------------------------------------------------------------------
+BASE
+--------------------------------------------------------------------------------------------------------------------------------*/
+* {
+	margin: 0;
+	border: 0;
+	padding: 0;
+	-webkit-tap-highlight-color: transparent;
+
+	&,
+	&::before,
+	&::after {
+		box-sizing: border-box;
+	}
+
+	&:focus,
+	&:active {
+		outline: none;
+	}
+}
+
+.bred {
+	border: 1px red solid;
+}
+
+nav,
+footer,
+header,
+aside {
+	display: block;
+}
+
+html {
+	scroll-behavior: smooth;
+}
+html,
+body {
+	inline-size: 100%;
+	block-size: 100%;
+}
+
+body {
+	background: var(--main);
+	overscroll-behavior: none;
+	text-rendering: optimizelegibility;
+	text-size-adjust: 100%;
+	font-family: var(--font);
+	font-size: 16px;
+	font-weight: 400;
+	-moz-osx-font-smoothing: grayscale;
+	-webkit-font-smoothing: antialiased;
+	text-wrap: balance;
+}
+
+svg {
+	max-width: 50px;
+	max-height: 50px;
+}
+
+.container {
+	margin-inline: auto;
+	min-inline-size: rem(320);
+	max-inline-size: var(--container-width);
+	padding-inline: 225px;
+
+	// @include xl{
+	// 	padding-inline: 115px;
+	// }
+
+	// @include lg{
+	// 	padding-inline: 80px;
+	// }
+
+	// @include md{
+	// 	padding-inline: 45px;
+	// }
+
+	// @include sm{
+	// 	padding-inline: 15px;
+	// }
+
+
+
+
+	&__long {
+		margin-inline: auto;
+		min-inline-size: rem(320);
+		max-inline-size: var(--container-width);
+		padding-inline: 25px;
+	}
+}
+
+.img-responsive {
+	display: block;
+	width: 100%;
+	height: auto;
+	object-fit: cover;
+	overflow: hidden;
+}
+
+.image-bg {
+	position: relative;
+
+	img {
+		display: block;
+		position: absolute;
+		inset-block-start: 0;
+		inset-inline-start: 0;
+		object-fit: cover;
+		block-size: 100%;
+		inline-size: 100%;
+	}
+}
+
+.wrapper {
+	display: flex;
+	min-block-size: 100%;
+
+	/** Поменять на clip - если используется в проекте position: sticky */
+	overflow: hidden;
+	flex-direction: column;
+}
+
+.main {
+	position: relative;
+	flex: 1 1 auto;
+}
